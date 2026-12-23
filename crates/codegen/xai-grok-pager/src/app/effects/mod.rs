@@ -16,8 +16,10 @@ pub(super) use helpers::{
 };
 pub(crate) use helpers::{
     EffectMeta, RestoreProgressMsg, SessionFlags, is_disk_full_error,
-    persist_permission_mode_and_notify, persist_setting, sanitize_user_error,
+    persist_setting, sanitize_user_error,
 };
+#[cfg(test)]
+pub(crate) use helpers::persist_permission_mode_and_notify;
 #[cfg(feature = "local-workspace")]
 pub(crate) use helpers::reject_non_fs_only_advertised_tools;
 use helpers::*;
@@ -4545,7 +4547,7 @@ fn format_auth_lines(is_api_key_auth: bool, api_key_env_set: bool) -> String {
             "  Auth method: API key\n"
         };
         return format!(
-            "{method}  Run `grok login` to use your SuperGrok subscription instead.\n"
+            "{method}  Run `rivo login` to use your SuperGrok subscription instead.\n"
         );
     }
     String::from("  Auth method: OAuth\n")

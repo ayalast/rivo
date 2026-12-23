@@ -2278,7 +2278,7 @@ mod tests {
         assert_eq!(
             first_5,
             vec![
-                "rivo — fork of Grok Build 1.0 without upgrade nags",
+                "rivo — terminal-based AI coding assistant",
                 "",
                 "Usage: rivo [OPTIONS] [PROMPT] [COMMAND]",
                 "",

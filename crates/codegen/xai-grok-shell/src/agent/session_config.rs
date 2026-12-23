@@ -126,7 +126,7 @@ mod tests {
     #[test]
     fn options_have_one_selected_model_and_a_mode_per_effort() {
         let models = [
-            model("grok-build", "Grok Build"),
+            model("grok-build", "Rivo"),
             model("grok-4.5", "Grok 4.5"),
         ];
         let current = acp::ModelId::from("grok-build");
@@ -189,14 +189,14 @@ mod tests {
         let opt = SessionConfigOption {
             id: "grok-build".to_string(),
             category: "model".to_string(),
-            label: "Grok Build".to_string(),
+            label: "Rivo".to_string(),
             description: None,
             selected: true,
         };
         let v = serde_json::to_value(&opt).expect("serialize");
         assert_eq!(v["id"], "grok-build");
         assert_eq!(v["category"], "model");
-        assert_eq!(v["label"], "Grok Build");
+        assert_eq!(v["label"], "Rivo");
         assert_eq!(v["selected"], true);
         assert!(v.get("description").is_none());
     }

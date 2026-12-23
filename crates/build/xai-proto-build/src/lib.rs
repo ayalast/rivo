@@ -3,8 +3,11 @@ pub mod find_protoc;
 
 use anyhow::Context;
 use std::path::{Path, PathBuf};
+#[cfg(not(windows))]
 use std::process::{Command, Stdio};
-use std::{fs, iter};
+use std::fs;
+#[cfg(not(windows))]
+use std::iter;
 
 /// Find the protoc well-known types include directory.
 ///
@@ -112,7 +115,7 @@ impl XaiProtoBuilder {
     //   rather than
     fn emit_rerun_if_changed<'a>(
         protoc: Option<&Path>,
-        protoc_include_dir: Option<&Path>,
+        _protoc_include_dir: Option<&Path>,
         protos: impl IntoIterator<Item = &'a Path>,
         includes: impl IntoIterator<Item = &'a Path>,
     ) -> anyhow::Result<()> {

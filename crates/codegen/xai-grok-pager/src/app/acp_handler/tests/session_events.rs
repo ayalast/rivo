@@ -399,7 +399,7 @@
             &RetryState::Failed {
                 error_type: "api".into(),
                 message:
-                    "API error (status 402 Payment Required): Grok Build usage balance exhausted"
+                    "API error (status 402 Payment Required): Rivo usage balance exhausted"
                         .into(),
             },
             &mut session,
@@ -549,7 +549,7 @@
             &RetryState::Failed {
                 error_type: "legacy_auth".into(),
                 message: "Unauthorized (401) ... deprecated authentication method (WebLogin) ... \
-                          run `grok logout` then `grok login`"
+                          run `rivo logout` then `rivo login`"
                     .into(),
             },
             &mut session,

@@ -1328,7 +1328,7 @@ mod tests {
             ("plan", plan),
         ] {
             assert!(
-                !prompt.contains("You are a Grok Build agent"),
+                !prompt.contains("You are a Rivo subagent"),
                 "{name} prompt should not duplicate base template identity"
             );
         }

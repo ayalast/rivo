@@ -6596,6 +6596,15 @@ pub(crate) mod tests {
             voice_auth: None,
             voice_cmd_tx: None,
             voice_state: VoiceState::Idle,
+            cli_initial_agent_mode: None,
+            side_chats: crate::app::side_chat::SideChatStore::new(),
+            side_panel: SidePanelLayout::default(),
+            side_panel_preferences: Default::default(),
+            side_tab_hits: Vec::new(),
+            side_panel_frame: SidePanelFrame::default(),
+            window_manager: crate::views::window_manager::WindowManager::new(),
+            tiling_enabled: false,
+            tiling_last_area: None,
         }
     }
     pub(crate) fn test_app_with_agent() -> AppView {
@@ -8037,7 +8046,7 @@ pub(crate) mod tests {
     fn apply_auth_meta_clears_gate_on_subscription() {
         let mut app = test_app();
         app.gate = Some(xai_grok_shell::auth::GateInfo {
-            message: "Subscribe to use Grok Build".into(),
+            message: "Subscribe to use Rivo".into(),
             url: Some("https://grok.com/supergrok?referrer=grok-build".into()),
             label: None,
         });

@@ -1402,6 +1402,7 @@ pub(crate) async fn persist_setting(
 /// 2. Fire ACP `x.ai/yolo_mode_changed` (gated on disk success for
 ///    `WithRollback`; always for `BestEffort`).
 /// 3. Return the matching `TaskResult`.
+#[cfg_attr(not(test), allow(dead_code))]
 pub(crate) async fn persist_permission_mode_and_notify(
     canonical: &'static str,
     session_id: Option<acp::SessionId>,

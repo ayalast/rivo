@@ -128,6 +128,7 @@ impl ParentPlan {
 pub(super) struct ParentAnchor {
     path: PathBuf,
     identity: FileIdentity,
+    #[cfg_attr(not(unix), allow(dead_code))]
     directory: fs::File,
 }
 

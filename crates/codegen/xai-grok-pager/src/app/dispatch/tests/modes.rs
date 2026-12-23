@@ -445,6 +445,7 @@ fn set_yolo_mode_off_to_on_emits_persist_with_rollback() {
             canonical,
             persist,
             session_id,
+            ..
         } => {
             assert_eq!(*canonical, "always-approve");
             assert_eq!(
@@ -549,6 +550,7 @@ fn set_yolo_mode_on_to_off_emits_persist_with_rollback() {
             canonical,
             persist,
             session_id,
+            ..
         } => {
             assert_eq!(*canonical, "ask");
             assert_eq!(
@@ -1013,6 +1015,7 @@ fn set_yolo_mode_redispatch_same_value_still_emits_effect_and_toast() {
             canonical,
             persist,
             session_id,
+            ..
         } => {
             assert_eq!(
                 *canonical, "always-approve",
@@ -1336,6 +1339,7 @@ fn cycle_mode_pre_session_always_approve_to_normal_persists_ask() {
                 canonical: "ask",
                 session_id: None,
                 persist: crate::app::actions::PermissionModePersist::BestEffort,
+                ..
             }
         )),
         "pre-session Always-Approve → Normal must persist 'ask' \
@@ -1507,6 +1511,7 @@ fn set_permission_mode_default_overrides_canonical_to_default() {
             canonical,
             persist,
             session_id,
+            ..
         } => {
             assert_eq!(*canonical, "default");
             assert_eq!(

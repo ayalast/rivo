@@ -1210,7 +1210,7 @@ mod tests {
         use ratatui::layout::Rect;
 
         let theme = Theme::current();
-        const TEXT: &str = "Tip · Ask Grok about the docs";
+        const TEXT: &str = "Tip · Ask Rivo about the docs";
         let row_text = |width: u16| {
             let area = Rect {
                 x: 0,

@@ -404,7 +404,7 @@ pub struct LeaderArgs {
     name = "rivo",
     bin_name = "rivo",
     version = env!("VERSION_WITH_COMMIT"),
-    about = "rivo — fork of Grok Build 1.0 without upgrade nags",
+    about = "rivo — terminal-based AI coding assistant",
     disable_version_flag = true,
     next_display_order = None,
     help_template = "\

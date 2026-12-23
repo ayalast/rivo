@@ -267,15 +267,15 @@ fn all_tmux_finding_metadata_uses_stable_automatic_fix_ids_without_schema_change
         [
             (
                 crate::diagnostics::TMUX_CLIPBOARD_ID,
-                "grok doctor fix terminal.tmux-clipboard",
+                "rivo doctor fix terminal.tmux-clipboard",
             ),
             (
                 crate::diagnostics::DCS_PASSTHROUGH_ID,
-                "grok doctor fix terminal.dcs-passthrough",
+                "rivo doctor fix terminal.dcs-passthrough",
             ),
             (
                 crate::diagnostics::TMUX_EXTENDED_KEYS_ID,
-                "grok doctor fix terminal.tmux-extended-keys",
+                "rivo doctor fix terminal.tmux-extended-keys",
             ),
         ]
     );
